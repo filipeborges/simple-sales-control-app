@@ -1,13 +1,13 @@
-package br.com.filipeborges.financial_balance.app;
+package br.com.filipeborges.financial_balance;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class FinancialBalanceAppApplication {
+public class FinancialBalanceApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(FinancialBalanceAppApplication.class, args);
+		SpringApplication.run(FinancialBalanceApplication.class, args);
 	}
 
 }

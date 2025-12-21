@@ -1,10 +1,10 @@
-package br.com.filipeborges.financial_balance.app;
+package br.com.filipeborges.financial_balance;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class FinancialBalanceAppApplicationTests {
+class FinancialBalanceApplicationTests {
 
 	@Test
 	void contextLoads() {
