@@ -1,5 +1,6 @@
 package br.com.filipeborges.financial_balance.business.model;
 
+import javafx.collections.FXCollections;
 import lombok.*;
 
 import java.math.BigDecimal;
@@ -20,7 +21,7 @@ public class Balance {
         total = BigDecimal.ZERO;
         totalIncoming = BigDecimal.ZERO;
         totalOutcoming = BigDecimal.ZERO;
-        listIncomingOutcoming = new ArrayList<>();
+        listIncomingOutcoming = FXCollections.observableArrayList();
     }
 
     void addIncomingOutcoming(IncomingOutcoming incomingOutcoming) {
